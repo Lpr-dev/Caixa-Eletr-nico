@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caixa Eletrônico 24 horas</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="caixa.js" defer></script>
+</head>
+
+<body>
+
+    <h1>Caixa Eletrônico 24 horas</h1>
+    <h2 id="saldo"><span class="fake-button">Saldo: R$ 0,00</span></h2>
+
+    <input type="number" id="valorDeposito" placeholder="Valor a depositar">
+    <button onclick="caixa.depositar()">Depositar</button>
+
+    <input type="number" id="valorSaque" placeholder="Valor a sacar">
+    <button onclick="caixa.sacar()">Sacar</button>
+
+</body>
+
+</html>
